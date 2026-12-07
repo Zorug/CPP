@@ -6,7 +6,7 @@
 /*   By: cgross-s <cgross-s@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 14:13:58 by cgross-s          #+#    #+#             */
-/*   Updated: 2026/11/19 07:42:06 by cgross-s         ###   ########.fr       */
+/*   Updated: 2026/11/19 08:21:39 by cgross-s         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,7 +46,7 @@ public:
     typedef typename std::stack<T>::container_type::iterator iterator;
     typedef typename std::stack<T>::container_type::const_iterator const_iterator;
 
-    // 🧭 Navigation methods
+    // 🧭 Navigation methodsstack
     iterator begin() { return this->c.begin(); }
     iterator end() { return this->c.end(); }
 
