@@ -6,7 +6,7 @@
 /*   By: cgross-s <cgross-s@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 10:31:41 by cgross-s          #+#    #+#             */
-/*   Updated: 2026/12/09 11:00:01 by cgross-s         ###   ########.fr       */
+/*   Updated: 2026/12/10 07:51:53 by cgross-s         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,6 +19,8 @@
 # include <string>
 # include <map>
 # include <cstdlib>
+#include <cctype>
+#include <stdexcept>
 
 class BitcoinExchange
 {
