@@ -6,12 +6,13 @@
 /*   By: cgross-s <cgross-s@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 10:31:27 by cgross-s          #+#    #+#             */
-/*   Updated: 2026/12/09 11:06:20 by cgross-s         ###   ########.fr       */
+/*   Updated: 2026/12/11 09:33:45 by cgross-s         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../include/BitcoinExchange.hpp"
 
+// To use it we must do: ./btc <file>
 int	main(int argc, char **argv)
 {
 	if (argc != 2)

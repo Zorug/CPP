@@ -6,7 +6,7 @@
 /*   By: cgross-s <cgross-s@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 10:31:35 by cgross-s          #+#    #+#             */
-/*   Updated: 2026/12/10 08:57:42 by cgross-s         ###   ########.fr       */
+/*   Updated: 2026/12/11 10:32:15 by cgross-s         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,6 +32,10 @@ BitcoinExchange &BitcoinExchange::operator=(const BitcoinExchange &other)
 BitcoinExchange::~BitcoinExchange(void)
 {
 }
+
+/* ========================================================================== */
+/*                     STEP 1: LOAD THE DATABASE                              */
+/* ========================================================================== */
 
 void	BitcoinExchange::_loadDatabase(const std::string &filename)
 {
@@ -64,6 +68,10 @@ void	BitcoinExchange::_loadDatabase(const std::string &filename)
 		throw std::runtime_error("Error: database is empty or invalid.");
 }
 
+/* ========================================================================== */
+/*                 STEP 2: READ AND PROCESS INPUT FILE                        */
+/* ========================================================================== */
+
 void	BitcoinExchange::processInputFile(const std::string &filename) const
 {
 	std::ifstream	file(filename.c_str());
@@ -90,6 +98,10 @@ void	BitcoinExchange::processInputFile(const std::string &filename) const
 		this->_processLine(line);
 	}
 }
+
+/* ========================================================================== */
+/*                   STEP 3: VALIDATION OF DATE AND VALUE                     */
+/* ========================================================================== */
 
 bool	BitcoinExchange::_isValidDate(const std::string &date) const
 {
@@ -147,6 +159,10 @@ bool	BitcoinExchange::_isValidValue(const std::string &valStr, double &value) co
 	return (*endPtr == '\0');
 }
 
+/* ========================================================================== */
+/*          STEP 4: RESEARCH IN THE TREE (UPPER_BOUND) AND CALCULATION        */
+/* ========================================================================== */
+
 void	BitcoinExchange::_processLine(const std::string &line) const
 {
 	size_t	pipePos = line.find(" | ");
@@ -176,6 +192,8 @@ void	BitcoinExchange::_processLine(const std::string &line) const
 		return ;
 	}
 
+
+	
 	std::map<std::string, double>::const_iterator	it = this->_rates.upper_bound(date);
 	if (it == this->_rates.begin())
 	{
