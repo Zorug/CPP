@@ -47,6 +47,7 @@ void	BitcoinExchange::_loadDatabase(const std::string &filename)
 
 	while (std::getline(file, line))
 	{
+		// ignore header and empty lines
 		if (line.empty() || line == "date,exchange_rate")
 			continue;
 
