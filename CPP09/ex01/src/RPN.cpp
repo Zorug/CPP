@@ -6,11 +6,11 @@
 /*   By: cgross-s <cgross-s@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 10:16:07 by cgross-s          #+#    #+#             */
-/*   Updated: 2026/12/14 10:16:14 by cgross-s         ###   ########.fr       */
+/*   Updated: 2026/12/16 07:51:30 by cgross-s         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "RPN.hpp"
+#include "../include/RPN.hpp"
 
 RPN::RPN(void)
 {

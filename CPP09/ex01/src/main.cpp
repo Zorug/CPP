@@ -6,11 +6,11 @@
 /*   By: cgross-s <cgross-s@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 10:16:17 by cgross-s          #+#    #+#             */
-/*   Updated: 2026/12/14 10:16:19 by cgross-s         ###   ########.fr       */
+/*   Updated: 2026/12/16 07:53:02 by cgross-s         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "RPN.hpp"
+#include "../include/RPN.hpp"
 
 int	main(int argc, char **argv)
 {
@@ -33,3 +33,15 @@ int	main(int argc, char **argv)
 	}
 	return (0);
 }
+
+/*
+make
+./RPN "8 9 * 9 - 9 - 9 - 4 - 1 +"   # Esperado: 42
+./RPN "7 7 * 7 -"                   # Esperado: 42
+./RPN "1 2 * 2 / 2 * 2 4 - +"       # Esperado: 0
+./RPN "(1 + 1)"                     # Esperado: Error (no stderr)
+./RPN "5 0 /"                       # Esperado: Error (divisão por zero)
+./RPN "10 2 +"                      # Esperado: Error (número >= 10)
+./RPN "1 2 3 +"                     # Esperado: Error (sobra número na pilha)
+./RPN ""                            # Esperado: Error (string vazia)
+*/
