@@ -6,7 +6,7 @@
 /*   By: cgross-s <cgross-s@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 10:16:17 by cgross-s          #+#    #+#             */
-/*   Updated: 2026/12/16 07:53:02 by cgross-s         ###   ########.fr       */
+/*   Updated: 2026/12/19 16:41:21 by cgross-s         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,12 +36,12 @@ int	main(int argc, char **argv)
 
 /*
 make
-./RPN "8 9 * 9 - 9 - 9 - 4 - 1 +"   # Esperado: 42
-./RPN "7 7 * 7 -"                   # Esperado: 42
-./RPN "1 2 * 2 / 2 * 2 4 - +"       # Esperado: 0
-./RPN "(1 + 1)"                     # Esperado: Error (no stderr)
-./RPN "5 0 /"                       # Esperado: Error (divisão por zero)
-./RPN "10 2 +"                      # Esperado: Error (número >= 10)
-./RPN "1 2 3 +"                     # Esperado: Error (sobra número na pilha)
-./RPN ""                            # Esperado: Error (string vazia)
+./RPN "8 9 * 9 - 9 - 9 - 4 - 1 +"   # Expected: 42
+./RPN "7 7 * 7 -"                   # Expected: 42
+./RPN "1 2 * 2 / 2 * 2 4 - +"       # Expected: 0
+./RPN "(1 + 1)"                     # Expected: Error (on stderr)
+./RPN "5 0 /"                       # Expected: Error (division by zero)
+./RPN "10 2 +"                      # Expected: Error (number >= 10)
+./RPN "1 2 3 +"                     # Expected: Error (leftover number on stack)
+./RPN ""                            # Expected: Error (empty string)
 */
